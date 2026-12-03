@@ -537,6 +537,13 @@ h3 {
 
     overflow-y: auto;
 
+    /* Thin scrollbar on Firefox and other standards-based browsers */
+    scrollbar-width: thin;
+    scrollbar-color: #37447d #eaecf5;
+
+    /* Reserve the scrollbar space so the content does not jump */
+    scrollbar-gutter: stable;
+
     border-top: 1px solid #d9dce8;
 }
 
