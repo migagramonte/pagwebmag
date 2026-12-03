@@ -597,6 +597,18 @@ h3 {
     font-size: 0.85rem;
 }
 
+.home-columns .update a {
+    font-family: inherit;
+
+    font-size: inherit;
+
+    font-weight: 600;
+
+    text-decoration: underline;
+
+    text-underline-offset: 2px;
+}
+
 .update a:hover {
     text-decoration: underline;
 }
@@ -635,6 +647,22 @@ footer {
     font-family: Arial, sans-serif;
 
     font-size: 0.75rem;
+}
+
+footer .footer-contact {
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: #37447d;
+
+    text-decoration: underline;
+
+    text-underline-offset: 2px;
+}
+
+footer a:hover {
+    text-decoration: none;
 }
 
 
@@ -974,6 +1002,209 @@ footer {
     max-height: 600px;
 
     object-fit: contain;
+}
+
+
+/* ========================================
+   L6 — ENTRE IMAGENS E PALAVRAS
+======================================== */
+
+.illust-header {
+    padding: 80px 40px 50px;
+}
+
+.illust-header h1 {
+    margin-bottom: 20px;
+}
+
+.illust-subtitle {
+    color: #5d6175;
+
+    font-size: 1.4rem;
+
+    font-style: italic;
+
+    line-height: 1.35;
+}
+
+.illust-intro {
+    border-top: 1px solid #d9dce8;
+
+    padding: 50px 40px;
+}
+
+.illust-intro p {
+    max-width: 750px;
+
+    color: #5d6175;
+
+    font-size: 1.15rem;
+
+    margin-bottom: 20px;
+}
+
+.illust-intro .illust-signature {
+    color: #37447d;
+
+    font-style: italic;
+
+    margin-top: 40px;
+}
+
+.illust-contos {
+    border-top: 1px solid #d9dce8;
+
+    padding: 60px 40px 100px;
+}
+
+.illust-contos h2 {
+    color: #37447d;
+
+    margin-bottom: 40px;
+}
+
+.accordion {
+    max-width: 900px;
+}
+
+.accordion details {
+    border-bottom: 1px solid #d9dce8;
+}
+
+.accordion details:first-child {
+    border-top: 1px solid #d9dce8;
+}
+
+.accordion summary {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 22px 0;
+
+    cursor: pointer;
+
+    list-style: none;
+
+    color: #37447d;
+
+    font-size: 1.25rem;
+}
+
+.accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.accordion summary::after {
+    content: "+";
+
+    margin-left: auto;
+
+    color: #37447d;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 1.2rem;
+}
+
+.accordion details[open] summary::after {
+    content: "−";
+}
+
+.conto-name {
+    flex: 1;
+}
+
+.conto-icon {
+    flex: 0 0 32px;
+
+    width: 32px;
+
+    height: 32px;
+
+    object-fit: contain;
+}
+
+.conto-content {
+    max-width: 900px;
+
+    padding-bottom: 25px;
+
+    color: #5d6175;
+}
+
+/* Three illustration cards per conto */
+
+.conto-cards {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+
+    gap: 20px;
+}
+
+.illust-card a {
+    display: block;
+
+    cursor: zoom-in;
+}
+
+.illust-card img {
+    width: 100%;
+
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+
+    border: 1px solid #d9dce8;
+
+    transition: opacity 0.2s ease;
+}
+
+.illust-card a:hover img {
+    opacity: 0.85;
+}
+
+.illust-card p {
+    color: #5d6175;
+
+    font-size: 0.95rem;
+
+    margin-top: 12px;
+}
+
+.placeholder {
+    color: #a8adc4;
+
+    font-style: italic;
+}
+
+@media (max-width: 800px) {
+
+    .illust-header {
+        padding: 50px 20px 40px;
+    }
+
+    .illust-intro,
+    .illust-contos {
+        padding: 50px 20px;
+    }
+
+    .illust-subtitle {
+        font-size: 1.15rem;
+    }
+
+    .accordion summary {
+        font-size: 1.1rem;
+
+        gap: 12px;
+    }
+
+    .conto-cards {
+        grid-template-columns: 1fr;
+    }
 }
 
 
